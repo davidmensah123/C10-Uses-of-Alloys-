@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Useful Alloys</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .atom { transition: transform 0.3s ease; }
+        .slide-up { animation: slideUp 0.5s ease-out; }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Styles for automated marking */
+        .correct { border-color: #22c55e !important; background-color: #f0fdf4 !important; }
+        .incorrect { border-color: #ef4444 !important; background-color: #fef2f2 !important; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans leading-relaxed">
+
+    <!-- Header -->
+    <header class="bg-indigo-700 text-white py-12 px-6 shadow-lg text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Useful Alloys</h1>
+        <p class="text-indigo-100 text-lg max-w-2xl mx-auto">Discover why adding different atoms to metals changes their properties and makes them essential for modern life.</p>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-12 space-y-16">
+
+        <!-- Objectives -->
+        <section class="bg-indigo-50 rounded-2xl p-8 border border-indigo-100">
+            <h2 class="text-xl font-bold text-indigo-900 mb-4">Learning Objectives</h2>
+            <ul class="space-y-3">
+                <li class="flex items-start gap-3">
+                    <span class="text-indigo-500 mt-1">●</span>
+                    <span>Explain what an alloy is</span>
+                </li>
+                <li class="flex items-start gap-3">
+                    <span class="text-indigo-500 mt-1">●</span>
+                    <span>Explain why metals conduct electricity and heat</span>
+                </li>
+                <li class="flex items-start gap-3">
+                    <span class="text-indigo-500 mt-1">●</span>
+                    <span>Explain why additions to a metal structure affect its properties</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Theory: Structure Section -->
+        <section class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">Metal vs. Alloy Structure</h2>
+                <div class="space-y-4 text-slate-600">
+                    <p>In a <strong>Pure Metal</strong>, atoms are the same size and arranged in regular layers. These layers can easily slide over each other, making the metal soft and malleable.</p>
+                    <p class="bg-indigo-50 p-4 rounded-lg border-l-4 border-indigo-500 text-indigo-900">
+                        In an <strong>Alloy</strong>, there are atoms of different sizes. These larger or smaller atoms <strong>distort the layers</strong>. This makes it much harder for the layers to slide, resulting in a stronger, harder material.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="space-y-8 bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <!-- Pure Metal Illustration -->
+                <div class="text-center">
+                    <p class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-2">Pure Metal (Soft)</p>
+                    <svg viewBox="0 0 200 80" class="w-full h-auto">
+                        <g fill="#94a3b8" stroke="#475569" stroke-width="0.5">
+                            <!-- Row 1 -->
+                            <circle cx="20" cy="20" r="15" /> <circle cx="50" cy="20" r="15" /> <circle cx="80" cy="20" r="15" /> <circle cx="110" cy="20" r="15" /> <circle cx="140" cy="20" r="15" />
+                            <!-- Row 2 -->
+                            <circle cx="20" cy="50" r="15" /> <circle cx="50" cy="50" r="15" /> <circle cx="80" cy="50" r="15" /> <circle cx="110" cy="50" r="15" /> <circle cx="140" cy="50" r="15" />
+                        </g>
+                        <path d="M160 20 L180 20" stroke="#ef4444" stroke-width="2" marker-end="url(#arrow)" />
+                        <path d="M160 50 L140 50" stroke="#ef4444" stroke-width="2" marker-end="url(#arrow)" />
+                        <defs><marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ef4444" /></marker></defs>
+                    </svg>
+                    <p class="text-xs text-slate-500 mt-2">Regular layers slide easily</p>
+                </div>
+
+                <hr class="border-slate-100">
+
+                <!-- Alloy Illustration -->
+                <div class="text-center">
+                    <p class="text-sm font-bold uppercase tracking-wider text-indigo-500 mb-2">Alloy (Hard)</p>
+                    <svg viewBox="0 0 200 80" class="w-full h-auto">
+                        <g fill="#94a3b8" stroke="#475569" stroke-width="0.5">
+                            <!-- Distorted Row 1 -->
+                            <circle cx="20" cy="20" r="15" /> 
+                            <circle cx="55" cy="18" r="22" fill="#6366f1" /> <!-- Larger atom -->
+                            <circle cx="95" cy="20" r="15" /> 
+                            <circle cx="125" cy="20" r="15" />
+                            <!-- Distorted Row 2 -->
+                            <circle cx="22" cy="55" r="15" /> 
+                            <circle cx="52" cy="58" r="15" /> 
+                            <circle cx="85" cy="55" r="10" fill="#f59e0b" /> <!-- Smaller atom -->
+                            <circle cx="115" cy="52" r="15" />
+                        </g>
+                    </svg>
+                    <p class="text-xs text-slate-500 mt-2">Distorted layers cannot slide</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Alloys Gallery -->
+        <section>
+            <div class="flex items-center gap-3 mb-8">
+                <span class="bg-indigo-100 text-indigo-700 p-2 rounded-lg font-bold">01</span>
+                <h2 class="text-3xl font-bold">The Key Alloys</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Bronze -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-orange-700 font-bold">CuSn</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Bronze</h3>
+                    <p class="text-sm text-slate-500 mb-4">Copper + Tin</p>
+                    <div class="space-y-2">
+                        <p class="text-xs font-bold uppercase text-slate-400">Properties</p>
+                        <p class="text-sm">Tough and resistant to corrosion.</p>
+                        <p class="text-xs font-bold uppercase text-slate-400 mt-3">Uses</p>
+                        <p class="text-sm">Statues, ship's propellers, decorative items.</p>
+                    </div>
+                </div>
+
+                <!-- Brass -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-yellow-700 font-bold">CuZn</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Brass</h3>
+                    <p class="text-sm text-slate-500 mb-4">Copper + Zinc</p>
+                    <div class="space-y-2">
+                        <p class="text-xs font-bold uppercase text-slate-400">Properties</p>
+                        <p class="text-sm">Harder than copper but workable.</p>
+                        <p class="text-xs font-bold uppercase text-slate-400 mt-3">Uses</p>
+                        <p class="text-sm">Musical instruments, door fittings, taps.</p>
+                    </div>
+                </div>
+
+                <!-- Gold -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-amber-700 font-bold">Au+</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Gold Alloys</h3>
+                    <p class="text-sm text-slate-500 mb-4">Gold + Ag / Cu / Zn</p>
+                    <div class="space-y-2">
+                        <p class="text-xs font-bold uppercase text-slate-400">Properties</p>
+                        <p class="text-sm">Harder than pure gold, wears away less easily.</p>
+                        <p class="text-xs font-bold uppercase text-slate-400 mt-3">Uses</p>
+                        <p class="text-sm">Jewellery.</p>
+                    </div>
+                </div>
+
+                <!-- Steel (Low) -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-slate-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-slate-700 font-bold">FeC</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Low Carbon Steel</h3>
+                    <p class="text-sm text-slate-500 mb-4">Iron + small amount Carbon</p>
+                    <div class="space-y-2">
+                        <p class="text-xs font-bold uppercase text-slate-400">Properties</p>
+                        <p class="text-sm">Softer and easily shaped.</p>
+                        <p class="text-xs font-bold uppercase text-slate-400 mt-3">Uses</p>
+                        <p class="text-sm">Car bodies.</p>
+                    </div>
+                </div>
+
+                <!-- Steel (High) -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-slate-200 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-slate-800 font-bold">FeC+</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">High Carbon Steel</h3>
+                    <p class="text-sm text-slate-500 mb-4">Iron + more Carbon</p>
+                    <div class="space-y-2">
+                        <p class="text-xs font-bold uppercase text-slate-400">Properties</p>
+                        <p class="text-sm">Strong but brittle.</p>
+                        <p class="text-xs font-bold uppercase text-slate-400 mt-3">Uses</p>
+                        <p class="text-sm">Cutting tools.</p>
+                    </div>
+                </div>
+
+                <!-- Stainless Steel -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                        <span class="text-blue-700 font-bold">CrNi</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Stainless Steel</h3>
+                    <p class="text-sm text-slate-500 mb-4">Steel + Chromium + Nickel</p>
+                    <div class="space-y-2">
+                        <p class="text-xs font-bold uppercase text-slate-400">Properties</p>
+                        <p class="text-sm">Hard, resistant to corrosion.</p>
+                        <p class="text-xs font-bold uppercase text-slate-400 mt-3">Uses</p>
+                        <p class="text-sm">Cutlery, cooking utensils.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Task: Carat Calculator -->
+        <section class="bg-slate-900 text-white rounded-3xl p-10 shadow-xl overflow-hidden relative">
+            <div class="relative z-10">
+                <h2 class="text-2xl font-bold mb-6">Interactive: Gold Carat Calculator</h2>
+                <p class="mb-8 text-slate-400">Pure gold is 24 carats. Anything less is an alloy. Use the slider to see how the percentage changes.</p>
+                
+                <div class="max-w-md space-y-8">
+                    <div>
+                        <div class="flex justify-between mb-4">
+                            <span class="text-lg font-bold"><span id="caratValue">18</span> Carats</span>
+                            <span class="text-lg font-bold text-amber-400"><span id="percentValue">75</span>% Gold</span>
+                        </div>
+                        <input type="range" min="0" max="24" value="18" step="1" id="caratSlider" class="w-full h-3 bg-slate-700 rounded-lg appearance-none cursor-pointer accent-amber-500">
+                    </div>
+                    
+                    <div class="bg-slate-800 p-4 rounded-xl border border-slate-700">
+                        <p id="caratFact" class="text-sm italic text-slate-300">"18 carat gold is common for luxury jewellery as it balances durability with high gold content."</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Decorative circle -->
+            <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-amber-500/10 rounded-full blur-3xl"></div>
+        </section>
+
+        <!-- Progress Check Section -->
+        <section id="progress-check" class="bg-white rounded-2xl shadow-sm border border-slate-200 p-8">
+            <div class="flex items-center gap-3 mb-8">
+                <span class="bg-green-100 text-green-700 p-2 rounded-lg font-bold">02</span>
+                <h2 class="text-3xl font-bold">Progress Check</h2>
+            </div>
+            <p class="mb-8 text-slate-500 italic">Enter your answers below. The field will turn green if you include the correct scientific keywords.</p>
+
+            <div class="space-y-8">
+                <!-- Q1 -->
+                <div>
+                    <label class="block font-bold mb-2">1. Why are alloys stronger than pure metals?</label>
+                    <textarea id="pq1" class="w-full p-4 rounded-xl border border-slate-200 outline-none transition-all" rows="2" placeholder="Think about atoms and layers..."></textarea>
+                    <p class="text-xs mt-1 text-slate-400 italic">Keywords needed: distort, layers, slide</p>
+                </div>
+
+                <!-- Q2 -->
+                <div class="max-w-xs">
+                    <label class="block font-bold mb-2">2. What percentage of gold is in 18 carat gold?</label>
+                    <div class="flex items-center gap-3">
+                        <input type="text" id="pq2" class="w-24 p-3 rounded-xl border border-slate-200 outline-none" placeholder="0">
+                        <span class="font-bold">%</span>
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div>
+                    <label class="block font-bold mb-2">3. Why is high carbon steel used for cutting tools instead of low carbon steel?</label>
+                    <textarea id="pq3" class="w-full p-4 rounded-xl border border-slate-200 outline-none transition-all" rows="2" placeholder="Compare their properties..."></textarea>
+                </div>
+
+                <!-- Q4 -->
+                <div>
+                    <label class="block font-bold mb-2">4. Bronze is an alloy of what metals?</label>
+                    <input type="text" id="pq4" class="w-full p-3 rounded-xl border border-slate-200 outline-none" placeholder="Metal 1 and Metal 2">
+                </div>
+
+                <!-- Q5 -->
+                <div>
+                    <label class="block font-bold mb-2">5. State two uses of brass.</label>
+                    <input type="text" id="pq5" class="w-full p-3 rounded-xl border border-slate-200 outline-none" placeholder="Use 1, Use 2">
+                </div>
+            </div>
+
+            <button onclick="checkProgress()" class="mt-10 bg-indigo-600 text-white px-8 py-3 rounded-xl font-bold hover:bg-indigo-700 transition-colors shadow-lg">Check My Answers</button>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-100 py-12 px-6 text-center text-slate-500 border-t border-slate-200">
+        <p>&copy; 2024 Useful Alloys Science Department</p>
+    </footer>
+
+    <script>
+        // Carat Calculator Logic
+        const slider = document.getElementById('caratSlider');
+        const caratDisplay = document.getElementById('caratValue');
+        const percentDisplay = document.getElementById('percentValue');
+        const factDisplay = document.getElementById('caratFact');
+
+        const facts = {
+            24: "Pure gold! It is very soft and easily scratched, so it's rarely used for rings.",
+            18: "18 carat gold is 75% gold. It is the standard for high-end fine jewellery.",
+            12: "12 carat gold is exactly 50% gold and 50% other metals.",
+            9: "9 carat gold is common in the UK; it's very hard-wearing but contains more other metals than gold.",
+            0: "This isn't gold at all! It's 100% other metals."
+        };
+
+        slider.addEventListener('input', (e) => {
+            const val = e.target.value;
+            const percent = Math.round((val / 24) * 100);
+            caratDisplay.innerText = val;
+            percentDisplay.innerText = percent;
+            
+            // Find closest fact
+            let closest = 0;
+            if (val >= 24) closest = 24;
+            else if (val >= 18) closest = 18;
+            else if (val >= 12) closest = 12;
+            else if (val >= 9) closest = 9;
+            else closest = 0;
+            
+            factDisplay.innerText = facts[closest];
+        });
+
+        // Progress Check Logic
+        function checkProgress() {
+            const a1 = document.getElementById('pq1');
+            const a2 = document.getElementById('pq2');
+            const a3 = document.getElementById('pq3');
+            const a4 = document.getElementById('pq4');
+            const a5 = document.getElementById('pq5');
+
+            // Q1 Marking
+            const q1Val = a1.value.toLowerCase();
+            mark(a1, q1Val.includes('distort') && q1Val.includes('layer') && q1Val.includes('slide'));
+
+            // Q2 Marking
+            mark(a2, a2.value.trim() === '75');
+
+            // Q3 Marking
+            const q3Val = a3.value.toLowerCase();
+            mark(a3, q3Val.includes('hard') || q3Val.includes('strong'));
+
+            // Q4 Marking
+            const q4Val = a4.value.toLowerCase();
+            mark(a4, q4Val.includes('copper') && q4Val.includes('tin'));
+
+            // Q5 Marking
+            const q5Val = a5.value.toLowerCase();
+            const brassKeywords = ['instrument', 'musical', 'tap', 'door', 'fitting'];
+            let matches = 0;
+            brassKeywords.forEach(k => { if(q5Val.includes(k)) matches++; });
+            mark(a5, matches >= 2);
+        }
+
+        function mark(el, isCorrect) {
+            el.classList.remove('correct', 'incorrect');
+            el.classList.add(isCorrect ? 'correct' : 'incorrect');
+        }
+    </script>
+</body>
+</html>
